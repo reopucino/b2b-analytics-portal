@@ -1,5 +1,4 @@
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
-import { LogOut } from 'lucide-react';
 import { AuthProvider } from './features/auth/AuthContext';
 import { ProtectedRoute, PublicRoute } from './components/ProtectedRoute';
 import { LoginPage } from './pages/LoginPage';

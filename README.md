@@ -2,7 +2,7 @@
 
 Aplikasi portal multi-tenant B2B untuk mengelola proyek widget, kunci API (*API Key*), simulasi integrasi eksternal, serta analitik interaksi pengunjung secara *real-time*.
 
-- **Live Demo:** `[LIVE_DEMO_URL]`
+- **Live Demo:** [https://b2b-analytics-portal.vercel.app/](https://b2b-analytics-portal.vercel.app/)
 - **Tech Stack:** React, TypeScript, Vite (Oxlint), Tailwind CSS, Supabase (PostgreSQL, Auth, Edge Functions)
 
 ## Fitur Utama

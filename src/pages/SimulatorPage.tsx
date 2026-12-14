@@ -24,7 +24,7 @@ interface EventLogItem {
 }
 
 const SUPABASE_URL = import.meta.env.VITE_SUPABASE_URL as string;
-const SUPABASE_ANON_KEY = import.meta.env.VITE_SUPABASE_ANON_KEY as string;
+const SUPABASE_PUBLISHABLE_KEY = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY as string;
 
 export function SimulatorPage() {
   const [apiKey, setApiKey] = useState('');
@@ -64,8 +64,8 @@ export function SimulatorPage() {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
-          apikey: SUPABASE_ANON_KEY,
-          Authorization: `Bearer ${SUPABASE_ANON_KEY}`,
+          apikey: SUPABASE_PUBLISHABLE_KEY,
+          Authorization: `Bearer ${SUPABASE_PUBLISHABLE_KEY}`,
           'x-api-key': activeKey,
           'x-simulated-domain': activeDomain,
         },
@@ -112,8 +112,8 @@ export function SimulatorPage() {
       const res = await fetch(`${SUPABASE_URL}/functions/v1/widget-init`, {
         method: 'GET',
         headers: {
-          apikey: SUPABASE_ANON_KEY,
-          Authorization: `Bearer ${SUPABASE_ANON_KEY}`,
+          apikey: SUPABASE_PUBLISHABLE_KEY,
+          Authorization: `Bearer ${SUPABASE_PUBLISHABLE_KEY}`,
           'x-api-key': cleanKey,
           'x-simulated-domain': cleanDomain,
         },

@@ -60,7 +60,7 @@ Dilengkapi relasi `ON DELETE CASCADE` dan *index* untuk mempercepat pencarian ke
    ```bash
    npm install
    ```
-3. Salin `.env.example` menjadi `.env`, lalu isi `VITE_SUPABASE_URL` dan `VITE_SUPABASE_ANON_KEY` dari proyek Supabase kamu.
+3. Salin `.env.example` menjadi `.env`, lalu isi `VITE_SUPABASE_URL` dan `VITE_SUPABASE_PUBLISHABLE_KEY` dari proyek Supabase kamu.
 4. Jalankan server pengembangan:
    ```bash
    npm run dev
@@ -73,5 +73,7 @@ Dilengkapi relasi `ON DELETE CASCADE` dan *index* untuk mempercepat pencarian ke
    ```
 
 ## Cuplikan Antarmuka
-
-*(Tambahkan screenshot halaman Dashboard Proyek, Widget Simulator, dan Analytics Dashboard di sini setelah deploy.)*
+![login preview](/images/1.png "login preview")
+![dashboard preview](/images/2.png "dashboard preview")
+![widget editor preview](/images/3.png "widget editor preview")
+![analytics preview](/images/4.png "analytics preview")
